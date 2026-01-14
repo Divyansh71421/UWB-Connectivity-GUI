@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <title>UWB Visualizer</title>
+  <link rel="stylesheet" href="/static/style.css">
+  <script src="https://cdn.socket.io/4.7.2/socket.io.min.js"></script>
+</head>
+
+<body>
+  <div id="appOuter" style="width:1370px; margin:18px auto;">
+    <!-- LEFT LED PANEL (170px) -->
+    <aside id="leftPanel">
+      <!-- Anchor LEDs -->
+      <div class="ledRow">
+        <div id="A1" class="ledDot"></div><span class="ledLabel">Anchor 0</span>
+      </div>
+      <div class="ledRow">
+        <div id="A2" class="ledDot"></div><span class="ledLabel">Anchor 1</span>
+      </div>
+      <div class="ledRow">
+        <div id="A3" class="ledDot"></div><span class="ledLabel">Anchor 2</span>
+      </div>
+      <div class="ledRow">
+        <div id="A4" class="ledDot"></div><span class="ledLabel">Anchor 3</span>
+      </div>
+      <div class="ledRow">
+        <div id="A5" class="ledDot"></div><span class="ledLabel">Anchor 4</span>
+      </div>
+      <div class="ledRow">
+        <div id="A6" class="ledDot"></div><span class="ledLabel">Anchor 5</span>
+      </div>
+    </aside>
+
+    <!-- MAIN CANVAS (1200x1200) -->
+    <main id="mainPanel">
+      <div id="title">UNO MINDA UWB LOCALIZATION USER INTERFACE</div>
+      <div id="canvasWrapper">
+        <canvas id="vizCanvas" width="1200" height="1200"></canvas>
+        <div id="infoBox">X: 0<br>Y: 0<br>Status: Unknown</div>
+      </div>
+    </main>
+  </div>
+
+  <script src="/static/canvas.js"></script>
+</body>
+
+</html>

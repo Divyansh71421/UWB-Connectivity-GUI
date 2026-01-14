@@ -1,0 +1,113 @@
+/* static/style.css */
+body {
+  margin: 0;
+  background: #111;
+  color: #fff;
+  font-family: Arial, Helvetica, sans-serif;
+  display: flex;
+  justify-content: center;
+}
+
+/* Outer fixed container width = left 170 + canvas 1200 = 1370 */
+#appOuter {
+  display: flex;
+  gap: 0;
+}
+
+/* Left panel - fixed 170px */
+#leftPanel {
+  width: 170px;
+  background: #1a1a1a;
+  padding: 18px;
+  box-sizing: border-box;
+  border-right: 1px solid rgba(255, 255, 255, 0.04);
+  height: 1240px;
+  /* a bit larger than canvas */
+}
+
+#anchorsTitle {
+  color: #fff;
+  font-weight: 600;
+  margin-bottom: 10px;
+  font-size: 15px;
+}
+
+.ledRow {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 10px 0;
+}
+
+.ledDot {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: #8b0000;
+  box-shadow: 0 0 6px rgba(139, 0, 0, 0.9);
+  border: 2px solid #333;
+}
+
+.ledLabel {
+  font-size: 15px;
+  color: #ddd;
+}
+
+/* Main panel 1200 */
+#mainPanel {
+  width: 1200px;
+  padding-left: 12px;
+  box-sizing: border-box;
+  position: relative;
+}
+
+#title {
+  text-align: center;
+  color: #4da6ff;
+  font-weight: 600;
+  margin-bottom: 6px;
+  font-size: 18px;
+  animation: titleGlow 2s ease-in-out infinite;
+  text-shadow: 0 0 10px rgba(77, 166, 255, 0.5);
+}
+
+@keyframes titleGlow {
+
+  0%,
+  100% {
+    text-shadow: 0 0 10px rgba(77, 166, 255, 0.5), 0 0 20px rgba(77, 166, 255, 0.3);
+  }
+
+  50% {
+    text-shadow: 0 0 20px rgba(77, 166, 255, 0.8), 0 0 30px rgba(77, 166, 255, 0.5), 0 0 40px rgba(77, 166, 255, 0.3);
+  }
+}
+
+/* Canvas wrapper fixed 1200x1200 */
+#canvasWrapper {
+  width: 1200px;
+  height: 1200px;
+  position: relative;
+  display: block;
+}
+
+#vizCanvas {
+  width: 1200px;
+  height: 1200px;
+  background: #ffffff;
+  border: 1px solid #1d1c1c;
+  display: block;
+}
+
+/* Info box top-right of canvas */
+#infoBox {
+  position: absolute;
+  top: 18px;
+  right: 18px;
+  background: rgba(0, 0, 0, 0.55);
+  padding: 8px 10px;
+  border-radius: 6px;
+  font-size: 16px;
+  text-align: right;
+  color: #fff;
+}
